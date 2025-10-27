@@ -24,3 +24,23 @@ function pobierzWartosci() {
 
     console.log(imie, nazwisko, numerZDziennika)
 }
+
+function zadanieDodatkowe() {
+    const a = parseInt(prompt("Podaj liczbę")) // zapytaj usera o liczbę
+
+    // console.log(a + a)
+    const b = parseInt(prompt("Podaj drugą liczbę")) // zapytaj usera o drugą liczbę
+
+    const operacja = prompt("Podaj operację (+, -, *, /)") // zapytaj usera o operacje (+, -, *, /) 
+
+    if (operacja === "+") {
+        console.log(a + b)
+    }
+    if (operacja === "-") {
+        console.log(a - b)
+    }
+
+    // dokończ samodzielnie
+    console.log(a * b)
+    console.log(a / b)
+}
